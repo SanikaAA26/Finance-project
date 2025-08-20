@@ -1,2 +1,2 @@
 # Finance-project
-Created a finance project
+Created a finance project.
